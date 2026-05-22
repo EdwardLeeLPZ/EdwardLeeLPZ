@@ -62,7 +62,7 @@ Qingwen Zhang, Yi Yang, <b><u>Peizheng Li</u></b>, Olov Andersson, Patric Jensfe
 **[FAM-HRI: Foundation-Model Assisted Multi-Modal Human-Robot Interaction Combining Gaze and Speech](https://arxiv.org/abs/2503.16492)**  
 <font color="gray"><i>Foundation-model assisted multimodal human-robot interaction combining gaze tracking and speech understanding.</i></font>  
 Yuzhi Lai, Shenghai Yuan, Boya Zhang, Benjamin Kiefer, <b><u>Peizheng Li</u></b>, Tianchen Deng, Andreas Zell  
-*arXiv:2503.16492*, 2025  
+*IEEE Transactions on Automation Science and Engineering*, 2026  
 
 **[Sticky-Glance: Robust Intent Recognition for Human Robot Collaboration via Single-Glance](https://arxiv.org/abs/2603.06121)**  
 <font color="gray"><i>Robust single-glance intent recognition for natural human-robot collaboration in shared workspaces.</i></font>  
