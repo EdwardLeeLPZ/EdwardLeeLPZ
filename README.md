@@ -26,7 +26,7 @@
 
 My research focuses on building autonomous systems that **perceive, model, and reliably act in the 3D physical world**, spanning 3D/4D dynamics scene understanding, open-world modeling, spatial intelligence, and embodied systems.
 
-I am a PhD researcher at the [University of Tübingen](https://uni-tuebingen.de/en) and [Mercedes-Benz AG R&D](https://www.mercedes-benz.com/en/), advised by [Prof. Andreas Geiger](https://www.cvlibs.net/) and [Prof. Andreas Zell](https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/kognitive-systeme/the-chair/staff/prof-dr-andreas-zell/). My work bridges academic research and industrial-scale engineering, spanning large-scale data pipelines and real-world vehicle deployments, with publications at **CVPR, ICCV, ECCV, and IJCAI** as first or core author across 4 consecutive years.
+I am a PhD researcher at the [University of Tübingen](https://uni-tuebingen.de/en) and [Mercedes-Benz AG R&D](https://www.mercedes-benz.com/en/), advised by [Prof. Andreas Geiger](https://www.cvlibs.net/) and [Prof. Andreas Zell](https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/kognitive-systeme/the-chair/staff/prof-dr-andreas-zell/). My work bridges academic research and industrial-scale engineering, spanning large-scale data pipelines and real-world vehicle deployments, with publications at **CVPR, ICCV, ECCV, ICML, IJCAI, and IROS** as first or core author.
 
 > _Getting AI into the physical world is pretty cool I guess._
 
@@ -56,17 +56,37 @@ Qingwen Zhang, Yi Yang, <b><u>Peizheng Li</u></b>, Olov Andersson, Patric Jensfe
 
 **[PowerBEV: A Powerful Yet Lightweight Framework for Instance Prediction in Bird's-Eye View](https://www.ijcai.org/proceedings/2023/0120.pdf)**  
 <font color="gray"><i>Lightweight yet powerful BEV framework for joint instance segmentation and future motion prediction.</i></font>  
-<b><u>Peizheng Li</u></b>, Shuxiao Ding, Xieyuanli Chen, Niklas Hanselmann, Marius Cordts, Juergen Gall &nbsp;<font color="gray"><i></i></font>  
+<b><u>Peizheng Li</u></b>, Shuxiao Ding, Xieyuanli Chen, Niklas Hanselmann, Marius Cordts, Juergen Gall  
 *International Joint Conference on Artificial Intelligence (**IJCAI 2023**)*  
 
-**[FAM-HRI: Foundation-Model Assisted Multi-Modal Human-Robot Interaction Combining Gaze and Speech](https://arxiv.org/abs/2503.16492)**  
-<font color="gray"><i>Foundation-model assisted multimodal human-robot interaction combining gaze tracking and speech understanding.</i></font>  
-Yuzhi Lai, Shenghai Yuan, Boya Zhang, Benjamin Kiefer, <b><u>Peizheng Li</u></b>, Tianchen Deng, Andreas Zell  
-*IEEE Transactions on Automation Science and Engineering*, 2026  
+**[G2DP: Diffusion Planning with Spatio-Temporal Grid Guidance](https://arxiv.org/abs/2606.26017)**  
+<font color="gray"><i>Grid-guided diffusion planner injecting dense spatio-temporal cost gradients into denoising for safe, route-adherent closed-loop driving.</i></font>  
+Hang Yu, Ye Jin, Alessandro Canevaro, Julian Schmidt, Julian Jordan, <b><u>Peizheng Li</u></b>, Marc Kaufeld, Silvan Lindner, Johannes Betz, Wilhelm Stork  
+*IEEE/RSJ International Conference on Intelligent Robots and Systems (**IROS 2026**)* &nbsp;·&nbsp; 🏆 **SOTA on nuPlan** (closed-loop)  
 
-**[Sticky-Glance: Robust Intent Recognition for Human Robot Collaboration via Single-Glance](https://arxiv.org/abs/2603.06121)**  
-<font color="gray"><i>Robust single-glance intent recognition for natural human-robot collaboration in shared workspaces.</i></font>  
-Yuzhi Lai, Shenghai Yuan, <b><u>Peizheng Li</u></b>, Andreas Zell  
+**[Shift & Drift: A Zero-Shot Benchmark for Generalizable and Robust Autonomous Driving Motion Planning](https://arxiv.org/abs/2607.07844)**  
+<font color="gray"><i>Zero-shot dual-track benchmark stress-testing motion planners under semantic shift and state-distribution drift in closed-loop driving.</i></font>  
+Alessandro Canevaro, Hang Yu, Julian Schmidt, <b><u>Peizheng Li</u></b>, Silvan Lindner, Wilhelm Stork, Georg Martius, Julian Jordan  
+*IEEE/RSJ International Conference on Intelligent Robots and Systems (**IROS 2026**)*  
+
+**[FAM-HRI: Foundation-Model Assisted Multimodal Human-Robot Interaction Combining Gaze and Speech](https://arxiv.org/abs/2503.16492)**  
+<font color="gray"><i>Foundation-model assisted multimodal HRI that fuses gaze and speech via LLMs for intuitive robot manipulation.</i></font>  
+Yuzhi Lai, Shenghai Yuan, <b><u>Peizheng Li</u></b>, Boya Zhang, Benjamin Kiefer, Tianchen Deng, Andreas Zell  
+*IEEE Transactions on Automation Science and Engineering (**T-ASE 2026**)*  
+
+**[Seizure-Semiology-Suite (S3): A Clinically Multimodal Dataset, Benchmark, and Models for Seizure Semiology Understanding](https://arxiv.org/abs/2605.21852)**  
+<font color="gray"><i>Clinically grounded multimodal benchmark and models for fine-grained seizure semiology understanding.</i></font>  
+Lina Zhang, Tonmoy Monsoor, <b><u>Peizheng Li</u></b>, et al.  
+*International Conference on Machine Learning (**ICML 2026, Highlight**)*  
+
+**[Can Multimodal Large Language Models Understand Pathologic Movements? A Pilot Study on Seizure Semiology](https://arxiv.org/abs/2605.03352)**  
+<font color="gray"><i>Pilot study evaluating multimodal large language models for interpretable pathological movement recognition in seizure videos.</i></font>  
+Lina Zhang, Tonmoy Monsoor, Mehmet Efe Lorasdagi, Prateik Sinha, Chong Han, <b><u>Peizheng Li</u></b>, et al.  
+*IEEE Engineering in Medicine and Biology Society (**EMBC 2026**)*  
+
+**[Glance-Say: Multimodal Human-Robot Collaboration and Intent Recognition via Sticky Glance](https://arxiv.org/abs/2603.06121)**  
+<font color="gray"><i>Gaze-speech multimodal interaction fusing sticky-glance intent stabilization and shared control for assistive robotic manipulation.</i></font>  
+Yuzhi Lai, Shenghai Yuan, <b><u>Peizheng Li</u></b>, Benjamin Kiefer, Andreas Zell  
 *arXiv:2603.06121*, 2026  
 
 **[TQD-Track: Temporal Query Denoising for 3D Multi-Object Tracking](https://arxiv.org/abs/2504.03258)**  
@@ -81,6 +101,7 @@ Yuzhi Lai, Shenghai Yuan, <b><u>Peizheng Li</u></b>, Jun Lou, Andreas Zell
 
 ## 📰 Recent News
 
+- **Jul 2026** &nbsp;— G2DP and Shift & Drift accepted at **IROS 2026** 🎉
 - **Feb 2026** &nbsp;— SpaceDrive accepted at **CVPR 2026** 🎉 &nbsp;·&nbsp; #1 nuScenes open-loop &nbsp;·&nbsp; #2 Bench2Drive closed-loop
 - **Jun 2025** &nbsp;— AGO accepted at **ICCV 2025** 🎉
 - **Jul 2024** &nbsp;— SeFlow accepted at **ECCV 2024** 🎉 &nbsp;·&nbsp; #1 Argoverse 2 self-supervised scene flow
