@@ -2,8 +2,8 @@
 
 <p align="center">
   <b>PhD Researcher | Spatial Intelligence · Embodied AI · Foundation Models for Physical World</b><br>
-  <a href="https://uni-tuebingen.de/en">University of Tübingen</a> &nbsp;·&nbsp;
-  <a href="https://www.mercedes-benz.com/en/">Mercedes-Benz AG R&D</a>
+  Ph.D. Candidate, <a href="https://uni-tuebingen.de/en">University of Tübingen</a> &nbsp;·&nbsp;
+  Formerly <a href="https://www.mercedes-benz.com/en/">Mercedes-Benz R&D</a> (2021–2026)
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 My research focuses on building autonomous systems that **perceive, model, and reliably act in the 3D physical world**, spanning 3D/4D dynamics scene understanding, open-world modeling, spatial intelligence, and embodied systems.
 
-I am a PhD researcher at the [University of Tübingen](https://uni-tuebingen.de/en) and [Mercedes-Benz AG R&D](https://www.mercedes-benz.com/en/), advised by [Prof. Andreas Geiger](https://www.cvlibs.net/) and [Prof. Andreas Zell](https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/kognitive-systeme/the-chair/staff/prof-dr-andreas-zell/). My work bridges academic research and industrial-scale engineering, spanning large-scale data pipelines and real-world vehicle deployments, with publications at **CVPR, ICCV, ECCV, ICML, IJCAI, and IROS** as first or core author.
+I am a PhD candidate at the [University of Tübingen](https://uni-tuebingen.de/en), advised by [Prof. Andreas Geiger](https://www.cvlibs.net/) and [Prof. Andreas Zell](https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/kognitive-systeme/the-chair/staff/prof-dr-andreas-zell/). From 2021 to 2026 I spent five years in autonomous driving R&D at [Mercedes-Benz](https://www.mercedes-benz.com/en/), including 2023–2026 as an industrial PhD researcher, where I led large-scale auto-labeling on production-fleet data and a closed-loop deployment on a real test vehicle. My work bridges academic research and industrial-scale engineering, with publications at **CVPR, ICCV, ECCV, ICML, IJCAI, and IROS** as first or core author.
 
 > _Getting AI into the physical world is pretty cool I guess._
 
@@ -36,6 +36,16 @@ I am a PhD researcher at the [University of Tübingen](https://uni-tuebingen.de/
 - **Spatial Intelligence for VLM/VLA** — spatial awareness into VLM/VLA and physically-consistent 3D reasoning
 - **Self-Supervised 3D Dynamics** — scene flow estimation, motion understanding, and scalable learning from real-world data
 - **Embodied Robotics** — foundation-model-driven multimodal interaction for robot-human-collaboration in physical environments
+
+## 🚗 Projects
+
+**[AGO++: Real-Vehicle Closed-Loop Deployment of Open-Vocabulary 3D Occupancy](https://edwardleelpz.github.io/projects/open-vocabulary-occupancy-vehicle-deployment/)**  
+<font color="gray"><i>Closed-loop avoidance of an obstacle class learned without manual labels, with three front cameras on a Mercedes-Benz test vehicle.</i></font>  
+[nxtAIM](https://nxtaim.de/) Demo 2026 &nbsp;·&nbsp; project leader  
+
+**[Large-Scale Open-Vocabulary 3D Occupancy Auto-Labeling](https://edwardleelpz.github.io/projects/occupancy-auto-labeling-pipeline/)**  
+<font color="gray"><i>30,000 open-vocabulary labeled keyframes from 1,500 production-fleet driving episodes, without manual annotation.</i></font>  
+[nxtAIM](https://nxtaim.de/) Demo 2026 &nbsp;·&nbsp; project leader  
 
 ## 📚 Publications
 
@@ -69,6 +79,11 @@ Hang Yu, Ye Jin, Alessandro Canevaro, Julian Schmidt, Julian Jordan, <b><u>Peizh
 Alessandro Canevaro, Hang Yu, Julian Schmidt, <b><u>Peizheng Li</u></b>, Silvan Lindner, Wilhelm Stork, Georg Martius, Julian Jordan  
 *IEEE/RSJ International Conference on Intelligent Robots and Systems (**IROS 2026**)*  
 
+**[TQD-Track: Temporal Query Denoising for 3D Multi-Object Tracking](https://arxiv.org/abs/2504.03258)**  
+<font color="gray"><i>Temporal query denoising approach for robust 3D multi-object tracking in autonomous driving scenarios.</i></font>  
+Yutong Yang, Shuxiao Ding, Mohammed Amine Bencheikh Lehocine, Julian Wiederer, Markus Braun, <b><u>Peizheng Li</u></b>, Juergen Gall, Bin Yang  
+*British Machine Vision Conference (**BMVC 2026**)*  
+
 **[FAM-HRI: Foundation-Model Assisted Multimodal Human-Robot Interaction Combining Gaze and Speech](https://arxiv.org/abs/2503.16492)**  
 <font color="gray"><i>Foundation-model assisted multimodal HRI that fuses gaze and speech via LLMs for intuitive robot manipulation.</i></font>  
 Yuzhi Lai, Shenghai Yuan, <b><u>Peizheng Li</u></b>, Boya Zhang, Benjamin Kiefer, Tianchen Deng, Andreas Zell  
@@ -84,44 +99,42 @@ Lina Zhang, Tonmoy Monsoor, <b><u>Peizheng Li</u></b>, et al.
 Lina Zhang, Tonmoy Monsoor, Mehmet Efe Lorasdagi, Prateik Sinha, Chong Han, <b><u>Peizheng Li</u></b>, et al.  
 *IEEE Engineering in Medicine and Biology Society (**EMBC 2026**)*  
 
+**[SEER-VAR: Semantic Egocentric Environment Reasoner for Vehicle Augmented Reality](https://arxiv.org/abs/2508.17255)**  
+<font color="gray"><i>Semantic egocentric environment reasoning for vehicle augmented reality with spatial understanding.</i></font>  
+Yuzhi Lai, Shenghai Yuan, <b><u>Peizheng Li</u></b>, Jun Lou, Andreas Zell  
+*IEEE/CVF Winter Conference on Applications of Computer Vision (**WACV 2027**)*  
+
+**[Generative AI for Autonomous Driving: Frontiers and Opportunities](https://arxiv.org/abs/2505.08854)**  
+<font color="gray"><i>Comprehensive survey of generative AI across the autonomous driving stack, from VAEs, GANs, diffusion models and LLMs to image, LiDAR, trajectory, occupancy and video generation.</i></font>  
+Yuping Wang, Shuo Xing, et al. (49 authors, incl. <b><u>Peizheng Li</u></b>), Zhengzhong Tu  
+*ACM Computing Surveys (**ACM CSUR 2026**)*  
+
 **[Glance-Say: Multimodal Human-Robot Collaboration and Intent Recognition via Sticky Glance](https://arxiv.org/abs/2603.06121)**  
 <font color="gray"><i>Gaze-speech multimodal interaction fusing sticky-glance intent stabilization and shared control for assistive robotic manipulation.</i></font>  
 Yuzhi Lai, Shenghai Yuan, <b><u>Peizheng Li</u></b>, Benjamin Kiefer, Andreas Zell  
 *arXiv:2603.06121*, 2026  
 
-**[TQD-Track: Temporal Query Denoising for 3D Multi-Object Tracking](https://arxiv.org/abs/2504.03258)**  
-<font color="gray"><i>Temporal query denoising approach for robust 3D multi-object tracking in autonomous driving scenarios.</i></font>  
-Shuxiao Ding, Yutong Yang, Julian Wiederer, Markus Braun, <b><u>Peizheng Li</u></b>, Juergen Gall, Bin Yang  
-*arXiv:2504.03258*, 2025  
+**[Beyond Object Selection: Markerless Gaze-based Robot Placement at Arbitrary Positions](https://arxiv.org/abs/2609.00478)**  
+<font color="gray"><i>Markerless headset-robot alignment for gaze-based placement at arbitrary positions, measured by task-level gaze-surface intersection error rather than pose accuracy.</i></font>  
+Yuzhi Lai, William Marx, Shenghai Yuan, <b><u>Peizheng Li</u></b>, Zhuoyu Ran, Andreas Zell  
+*arXiv:2609.00478*, 2026  
 
-**[SEER-VAR: Semantic Egocentric Environment Reasoner for Vehicle Augmented Reality](https://arxiv.org/abs/2508.17255)**  
-<font color="gray"><i>Semantic egocentric environment reasoning for vehicle augmented reality with spatial understanding.</i></font>  
-Yuzhi Lai, Shenghai Yuan, <b><u>Peizheng Li</u></b>, Jun Lou, Andreas Zell  
-*arXiv:2508.17255*, 2025  
 
 ## 📰 Recent News
 
+- **Aug 2026** &nbsp;— TQD-Track accepted at **BMVC 2026** 🎉
 - **Jul 2026** &nbsp;— G2DP and Shift & Drift accepted at **IROS 2026** 🎉
 - **Feb 2026** &nbsp;— SpaceDrive accepted at **CVPR 2026** 🎉 &nbsp;·&nbsp; #1 nuScenes open-loop &nbsp;·&nbsp; #2 Bench2Drive closed-loop
 - **Jun 2025** &nbsp;— AGO accepted at **ICCV 2025** 🎉
 - **Jul 2024** &nbsp;— SeFlow accepted at **ECCV 2024** 🎉 &nbsp;·&nbsp; #1 Argoverse 2 self-supervised scene flow
 - **Apr 2023** &nbsp;— PowerBEV accepted at **IJCAI 2023** 🎉
 
-## 🛠️ Tech & Tools 
-<img src="https://img.shields.io/badge/-VSCode-007ACC?style=flat&logo=visual-studio-code&logoColor=white"> <img src="https://img.shields.io/badge/-Colab-F9AB00?style=flat&logo=google-colab&logoColor=white">
-<img src="https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white">
-<img src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white">
-<img src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white">
-<img src="https://img.shields.io/badge/-Azure-0089D6?style=flat&logo=microsoft-azure&logoColor=white">
-<img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white">
-<img src="https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white">
-<img src="https://img.shields.io/badge/-ChatGPT-FF0000?style=flat&logo=openai&logoColor=white">
-<img src="https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white">
-<img src="https://img.shields.io/badge/-MMDetection-brightgreen?style=flat">
-<img src="https://img.shields.io/badge/-Detectron2-blue?style=flat">
+## 🛠️ Tech & Tools
+
+<img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus&logoColor=white"> <img src="https://img.shields.io/badge/-CUDA-76B900?style=flat&logo=nvidia&logoColor=white"> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"> <img src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white"> <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white"> <img src="https://img.shields.io/badge/-Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white"> <img src="https://img.shields.io/badge/-Weights_&_Biases-FFBE00?style=flat&logo=weightsandbiases&logoColor=black"> <img src="https://img.shields.io/badge/-Flyte-7652A2?style=flat"> <img src="https://img.shields.io/badge/-SLURM-2C3E50?style=flat"> <img src="https://img.shields.io/badge/-Rerun-111111?style=flat">
 
 ---
 
-*I am open to **research scientist / research engineer** positions in spatial AI, robotics, autonomous driving, and embodied intelligence.*
+*I am open to **research scientist / research engineer** positions in spatial AI, robotics, autonomous driving, and embodied intelligence, remote or relocating within the US.*
 
 *🌐 [edwardleelpz.github.io](https://edwardleelpz.github.io/)*
