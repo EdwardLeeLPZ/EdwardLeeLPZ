@@ -135,6 +135,6 @@ Yuzhi Lai, William Marx, Shenghai Yuan, <b><u>Peizheng Li</u></b>, Zhuoyu Ran, A
 
 ---
 
-*I am open to **research scientist / research engineer** positions in spatial AI, robotics, autonomous driving, and embodied intelligence, remote or relocating within the US.*
+*I am open to **research scientist / research engineer** positions in spatial AI, robotics, autonomous driving, and embodied intelligence, remote within the US.*
 
 *🌐 [edwardleelpz.github.io](https://edwardleelpz.github.io/)*
